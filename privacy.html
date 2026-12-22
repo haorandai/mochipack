@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — MochiPack</title>
+  <meta name="description" content="MochiPack Privacy Policy: local-first on-device storage, zero cloud photos, no tracking, and optional text-only sync.">
+  <link rel="canonical" href="https://haorandai.github.io/mochipack/privacy.html">
+  <link rel="icon" type="image/svg+xml" href="./assets/mp-mark-light.svg">
+  <style>
+    :root {
+      --canvas: #F7F4EE;
+      --surface: #EDE8DF;
+      --ticket: #FFFFFF;
+      --ink: #382D26;
+      --ink-secondary: #5E544B;
+      --hairline: rgba(56, 45, 38, 0.14);
+      --accent: #9C4227;
+      --moss: #3E5C49;
+      --radius: 10px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #1E1915;
+        --surface: #2A231E;
+        --ticket: #2A231E;
+        --ink: #F4EFE6;
+        --ink-secondary: #BDB0A4;
+        --hairline: #4D4138;
+        --accent: #E38F73;
+        --moss: #9BB8A3;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px 20px; padding-bottom: 18px; border-bottom: 1px solid var(--hairline);
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "New York", Georgia, serif; font-size: 1.35rem; font-weight: 600;
+      letter-spacing: -0.02em; color: var(--ink); text-decoration: none;
+    }
+    .brand-mark {
+      width: 28px; height: 28px; border-radius: 6px;
+      border: 1px solid var(--hairline); display: block; flex-shrink: 0;
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.9rem; }
+    nav a { color: var(--ink-secondary); text-decoration: none; }
+    nav a:hover, nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .kicker {
+      font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.72rem;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-secondary); margin: 32px 0 8px;
+    }
+    h1 {
+      font-family: "New York", Georgia, serif; font-size: clamp(1.85rem, 4.5vw, 2.4rem);
+      font-weight: 600; letter-spacing: -0.02em; margin: 0 0 10px;
+    }
+    .meta { color: var(--ink-secondary); font-size: 0.9rem; margin: 0 0 24px; }
+    .summary {
+      background: var(--ticket); border: 1px solid var(--hairline); border-radius: var(--radius);
+      padding: 18px 20px; margin: 0 0 28px;
+    }
+    .summary strong { color: var(--ink); }
+    h2 {
+      font-family: "New York", Georgia, serif; font-size: 1.3rem; font-weight: 600;
+      margin: 28px 0 10px; padding-top: 14px; border-top: 1px solid var(--hairline);
+    }
+    p, li { color: var(--ink-secondary); }
+    strong { color: var(--ink); }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    code {
+      font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.88em;
+      background: var(--surface); padding: 1px 5px; border-radius: 4px; color: var(--ink);
+    }
+    a { color: var(--ink); text-underline-offset: 3px; }
+    footer {
+      margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--hairline);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 0.86rem; color: var(--ink-secondary);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://haorandai.github.io/mochipack/">
+        <img class="brand-mark" src="./assets/mp-mark-light.svg" alt="" width="28" height="28">
+        <span>MochiPack</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="https://haorandai.github.io/mochipack/">Overview</a>
+        <a href="https://haorandai.github.io/mochipack/privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="https://haorandai.github.io/mochipack/terms.html">Terms</a>
+        <a href="https://haorandai.github.io/mochipack/support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <p class="kicker">PRIVACY POLICY</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 22, 2026</p>
+
+      <div class="summary">
+        <strong>Plain-language summary:</strong> MochiPack works 100% on your iPhone without an account.
+        Your photos never leave your device, EXIF/GPS metadata is stripped when saved, and we do not use
+        advertising SDKs, behavioral analytics, or third-party tracking. If you choose to use optional
+        Cloud Sync (in cloud-enabled builds), only structured text details of your boxes and items are
+        synced when you tap <em>Sync Now</em>, and you can delete your cloud account inside the app at any time.
+      </div>
+
+      <h2>1. Data Stored Locally on Your iPhone</h2>
+      <p>By default, MochiPack stores all of your data exclusively on your device inside the app's local storage:</p>
+      <ul>
+        <li><strong>Archive ledger:</strong> Space/box names, rooms, item names, categories, triage decisions, location notes, and local usage counts saved in <code>mochipack-archive.json</code> and automatic local snapshots.</li>
+        <li><strong>Photos:</strong> Item photos and box snapshots captured via Camera or imported from your Photo Library are downsampled and re-encoded as JPEG with EXIF, TIFF, and GPS metadata stripped before saving locally.</li>
+        <li><strong>Device backup exclusion:</strong> Local archive data and photos are marked excluded from iCloud device backups. You can export a portable JSON backup anytime from <em>Settings &rarr; Export JSON</em>.</li>
+        <li><strong>On-device image analysis:</strong> Label and text recognition uses Apple's on-device Vision framework. Images are never uploaded to external servers for analysis.</li>
+      </ul>
+
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><strong>Camera:</strong> Used only when you choose to take photos of items or boxes inside MochiPack.</li>
+        <li><strong>Photo Library (Read):</strong> Used only when you explicitly select photos via the system Photo Picker to import items or box snapshots.</li>
+        <li><strong>Photo Library (Add Only):</strong> Used only when you tap <em>Save Receipt</em> to export your Archive Receipt summary image to Photos.</li>
+      </ul>
+
+      <h2>3. Optional Cloud Sync (Only When Enabled &amp; Signed In)</h2>
+      <p>
+        Offline-only builds do not connect to any backend servers and collect no personal data.
+        In cloud-enabled builds where you voluntarily choose to sign in with Apple or Google and use
+        manual Cloud Sync:
+      </p>
+      <ul>
+        <li><strong>Account identifiers:</strong> Your authentication user ID and email address (masked in the app UI) managed via Supabase Authentication using Sign in with Apple or Google OAuth (PKCE).</li>
+        <li><strong>Synced text metadata:</strong> Structured JSON data for your boxes, spaces, item names, categories, triage statuses, notes, and sync tombstones.</li>
+        <li><strong>Zero cloud photos:</strong> Full-resolution photos and thumbnails are <em>never</em> uploaded to our servers; they stay on your iPhone.</li>
+        <li><strong>Credentials:</strong> Session tokens are stored exclusively in the iOS Keychain (<code>AfterFirstUnlockThisDeviceOnly</code>).</li>
+        <li><strong>Apple revocation token:</strong> For Sign in with Apple accounts, an encrypted Apple refresh token is stored server-side solely to revoke Apple authorization if you delete your account.</li>
+      </ul>
+
+      <h2>4. In-App Purchases</h2>
+      <p>
+        Optional purchases (such as the one-time <em>Moving Pass</em>) are processed and verified directly
+        by Apple through StoreKit 2. MochiPack does not receive or store your payment card details.
+      </p>
+
+      <h2>5. Tracking, Ads, and Third-Party Sharing</h2>
+      <p>
+        MochiPack does <strong>not</strong> track you across apps or websites, does not contain advertising
+        SDKs, and does not sell or rent your data to third parties.
+      </p>
+
+      <h2>6. Deleting Your Data &amp; Cloud Account</h2>
+      <ul>
+        <li><strong>Local data:</strong> Choosing <em>Start Blank Move</em> in <em>Settings</em> starts an empty archive while saving a recoverable local <code>pre-switch</code> safety backup on your iPhone. To permanently remove all local app data, safety backups, and photos from your device, uninstall MochiPack from your iPhone.</li>
+        <li><strong>Cloud account deletion:</strong> If you signed in to optional Cloud Sync, open <em>Settings &rarr; Delete Cloud Account</em> to permanently delete your cloud account, synced metadata, entitlement records, and revoke Sign in with Apple authorization (where applicable). Your local on-device archive remains intact unless you also remove it.</li>
+      </ul>
+
+      <h2>7. Contact</h2>
+      <p>
+        Questions about this Privacy Policy or your data? Email us at
+        <a href="mailto:haorand16@gmail.com">haorand16@gmail.com</a>
+        or visit our <a href="https://haorandai.github.io/mochipack/support.html">Support page</a>.
+      </p>
+    </main>
+
+    <footer>
+      <span>MochiPack Privacy Policy</span>
+      <span>
+        <a href="https://haorandai.github.io/mochipack/">Overview</a> ·
+        <a href="https://haorandai.github.io/mochipack/terms.html">Terms of Use</a> ·
+        <a href="https://haorandai.github.io/mochipack/support.html">Support</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <rect id="paper-background" width="512" height="512" fill="#F5EFE6"/>
+  <g id="moving-box" transform="translate(0 44.25) scale(.25)">
+    <path id="cream-edge-bands" fill="#FBF4E7" d="M94 383 575 94 1930 150 1953 159V1245L1533 1582 1519 1599 94 1525Z"/>
+    <g id="kraft-cardboard" fill="#C9A276" stroke="#FFF8EB" stroke-width="2" stroke-opacity=".58" stroke-linejoin="round">
+      <path id="top-panel" d="M114 369 576 96 1929 152 1520 428Z"/>
+      <path id="right-panel" d="M1533 440 1951 161V1244L1533 1578Z"/>
+      <path id="front-panel" d="M97 385 1517 444V1597L97 1523Z"/>
+    </g>
+    <g id="terracotta-tape" fill="#AD4E31">
+      <path id="tape-strip" d="M1088 117 1342 128 950 420V1567.5L660 1552.4V408Z"/>
+      <path id="tape-over-fold" fill="#E5B77D" fill-opacity=".51" d="M683 392.4 970 405.1 950 420 660 408Z"/>
+    </g>
+  </g>
+</svg>

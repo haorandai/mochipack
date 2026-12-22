@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <style>
+    #confirmation-badge {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: seal-float 2.6s ease-in-out infinite;
+    }
+    @keyframes seal-float {
+      0%, 100% { transform: translateY(0) scale(1); }
+      42% { transform: translateY(-8px) scale(1.04); }
+      55% { transform: translateY(-8px) scale(1.015); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #confirmation-badge { animation: none; }
+    }
+  </style>
+  <rect id="paper-background" width="512" height="512" fill="#F5EFE6"/>
+  <g id="moving-box">
+    <path id="kraft-body" fill="#C9A276" d="M60 198.5C60 195.6 61.4 194.3 63.5 192.8C65.8 190.8 67.5 189.4 70.4 187.8L174.7 132.1C176.8 131 178.7 130.6 180.8 130.9L370.9 155.9C373 156.2 374.2 157 375.6 158.5L381 165C381.4 165.6 381.5 166.1 381.7 166.7C384.7 168.5 386.3 170.2 386.3 173.5L385.5 352.9C385.5 354.6 384.9 355.9 383.6 357L300.3 426.9C297.8 429 294.9 429.4 291.8 429L65.1 399.2C61.8 398.7 60 396.5 60 393.1Z"/>
+    <path id="right-face-shade" fill="#2A241E" opacity=".10" d="M298.7 220.1L380.6 165.7L381.7 166.7C384.7 168.5 386.3 170.2 386.3 173.5L385.5 352.9C385.5 354.6 384.9 355.9 383.6 357L300.3 426.9L300 226.2C300 223.8 299.7 222 298.7 220.1Z"/>
+    <g id="lid-folds" fill="#2A241E">
+      <path id="center-flap-seam" d="M115.5 163.9L119.2 161.9L342.4 188.5Q344 188.7 344.4 190.3L342.4 191.2Z"/>
+      <path id="lid-rim" d="M63.5 193.3Q64 192.9 65.1 193.1L298.4 219L379.4 165.1Q380.4 164.4 381 165.1Q381.9 166.1 380.9 167L299.1 221.8L64 195.5Q62.3 195.3 63.5 193.3Z"/>
+    </g>
+    <g id="sealing-tape">
+      <path id="tape-on-lid" fill="#AD4E31" d="M152 203.1L253.5 140.2Q254.2 139.8 255.3 140L301.3 145.9Q302.6 146.1 301.5 146.8L206.8 211.1Z"/>
+      <path id="lid-tape-highlight" fill="#C9A276" opacity=".18" d="M152 203.1L253.5 140.2Q254.2 139.8 255.3 140L301.3 145.9Q302.6 146.1 301.5 146.8L206.8 211.1Z"/>
+      <path id="tape-on-front" fill="#AD4E31" d="M152 203.1Q151.2 203.8 151.2 205.4V285Q151.2 285.9 152.2 286.1L205.7 292.6Q206.8 292.8 206.8 291.6V211.3Q206.8 210.8 206.2 210.6L152.7 204.2Q151.7 204 152 203.1Z"/>
+    </g>
+    <path id="box-edge-highlight" fill="none" stroke="#F5EFE6" stroke-width=".55" stroke-opacity=".65" d="M60 198.5C60 195.6 61.4 194.3 63.5 192.8C65.8 190.8 67.5 189.4 70.4 187.8L174.7 132.1C176.8 131 178.7 130.6 180.8 130.9L370.9 155.9C373 156.2 374.2 157 375.6 158.5L381 165C381.4 165.6 381.5 166.1 381.7 166.7C384.7 168.5 386.3 170.2 386.3 173.5L385.5 352.9C385.5 354.6 384.9 355.9 383.6 357L300.3 426.9C297.8 429 294.9 429.4 291.8 429L65.1 399.2C61.8 398.7 60 396.5 60 393.1Z"/>
+  </g>
+  <g id="confirmation-badge">
+    <ellipse id="sage-disc" cx="423.95" cy="117.55" rx="56.05" ry="55.26" fill="#5B7359" stroke="#F5EFE6" stroke-width=".55" stroke-opacity=".8"/>
+    <path id="check-mark" fill="#F5EFE6" d="M394.3 119.1L400.3 113Q401.7 111.6 403.2 113L418.2 128.2L451.7 94.4Q453.1 93 454.5 94.4L460.6 100.5Q461.9 101.9 460.6 103.4L419.8 144.6Q418.2 146.2 416.7 144.6L394.2 122.1Q392.9 120.6 394.3 119.1Z"/>
+  </g>
+</svg>
